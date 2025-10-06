@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lemonade Stand</title>
+  <link rel="stylesheet" href="lemonade.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Chewy&family=Baloo+2:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <h1>LEMONADE STAND</h1>
+
+  <div class="app-container">
+  
+    <div class="row">
+      <div class="pill" id="day-number"></div>
+      <div class="pill" id="weather"></div>
+      
+    </div>
+     <div class="controls">
+      <div class="pill" id="spending-display"></div>
+      <div class="pill" id="inventory-display"></div>
+    </div>
+
+   
+
+
+      <label>Set Lemonade Price: $<input type="number" id="price-input" value="1" step="0.25" min="0.25"></label>
+    <div class="row">
+    
+      <button class="action green" id="buy-supplies-btn">Buy Supplies</button>
+      <button class="action red" id="start-day-btn">Start Selling</button>
+    </div>
+
+ <button id="bank-btn">Go to Bank</button>
+ <button class="action red" id="reset-btn">Reset All Data</button>
+
+    <div class="results-title">Today's Results</div>
+    <div class="results-history" id="results"></div>
+
+  
+
+  </div>
+
+  <script src="lemonade.js"></script>
+</body>
+</html>
